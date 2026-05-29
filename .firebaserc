@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "firebase deploy --only hosting": "chat-next-c8aa2",
+    "default": "chat-next-c8aa2"
+  },
+  "targets": {},
+  "etags": {}
+}
